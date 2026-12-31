@@ -2,6 +2,8 @@
 
 An Astro website for teaching, research, outreach, and creative computing. The site is built as static files; `/live/` is a browser-based JupyterLite workspace with Python, R, and JavaScript.
 
+[![logo](dist/images/regalia.png)
+
 ## What you need
 
 - Node.js **22.23.4 or newer** and npm (Node 24 or newer is also suitable).
