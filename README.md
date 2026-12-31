@@ -2,7 +2,7 @@
 
 An Astro website for teaching, research, outreach, and creative computing. The site is built as static files; `/live/` is a browser-based JupyterLite workspace with Python, R, and JavaScript.
 
-[![logo](dist/images/regalia.png)
+[![logo](public/images/regalia.png)
 
 ## What you need
 
