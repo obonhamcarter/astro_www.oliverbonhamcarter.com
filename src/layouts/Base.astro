@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { navigation } from '../data/navigation.js';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title = 'Computing, curiosity & discovery', description = 'Teaching, research, and creative computing with Oliver Bonham-Carter at Allegheny College.' } = Astro.props;
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#09243d" />
+    <link rel="icon" href="/images/levelup.png" />
+    <title>{title} | Oliver Bonham-Carter</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="topline"><span>ALLEGHENY COLLEGE</span><span>COMPUTING · RESEARCH · CURIOSITY</span></div>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Oliver Bonham-Carter home">
+        <span class="brand-mark" aria-hidden="true">O<span>.</span></span>
+        <span class="brand-name">Oliver Bonham-Carter<small>COMPUTER SCIENTIST & EDUCATOR</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        {navigation.slice(0, 6).map((item) => <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}</a>)}
+        <details class="more-nav">
+          <summary>Explore <span aria-hidden="true">⌄</span></summary>
+          <div class="dropdown">
+            {navigation.slice(6).map((item) => <a href={item.href}>{item.label}</a>)}
+            <a href="https://data-gators.com/" target="_blank" rel="noopener noreferrer">DataGators ↗<span class="sr-only"> (opens in a new tab)</span></a>
+            <a href="https://cs-quests.com/" target="_blank" rel="noopener noreferrer">CS Quests ↗<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </details>
+      </nav>
+      <a class="header-cta" href="/live/" target="_blank" rel="noopener noreferrer">Launch notebook <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      <details class="mobile-menu">
+        <summary>Menu <span aria-hidden="true">☰</span></summary>
+        <nav aria-label="Mobile navigation">
+          {navigation.map((item) => <a href={item.href}>{item.label}</a>)}
+          <a href="https://data-gators.com/" target="_blank" rel="noopener noreferrer">DataGators (new tab)</a>
+          <a href="https://cs-quests.com/" target="_blank" rel="noopener noreferrer">CS Quests (new tab)</a>
+          <a href="/live/" target="_blank" rel="noopener noreferrer">Launch notebook (new tab)</a>
+        </nav>
+      </details>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div><p class="footer-brand">Oliver Bonham-Carter<span>.</span></p><p>Computer science at Allegheny College</p></div>
+        <div class="footer-links">
+          <a href="/contactandabout/">Get in touch</a>
+          <a href="https://github.com/developmentAC" target="_blank" rel="noopener noreferrer">GitHub ↗<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="/live/" target="_blank" rel="noopener noreferrer">Notebook ↗<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© {new Date().getFullYear()} Oliver Bonham-Carter</span><span>Meadville, Pennsylvania</span></div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+---
+layout: ../../../../layouts/Article.astro
+title: "Comm Competencies"
+---
+
+# Comm Competencies
+
+#### SWS\*105-04: Intro to Comm Competencies
+
+![drawing](/images/discretestructures/discrete2.png)
+
+### Academic Bulletin Description
+
+An exploration of four communication competencies: reading, writing, speaking, and listening. Students develop engaging voices as speakers and writers through study of concepts such as purpose, occasion, audience, and genre. The use of reading and listening to interpret ideas of others and form one’s own will be applied toward thesis-driven written and spoken texts. The topical material covered in the seminar varies from section to section and year to year. All first-year students take Introduction to Communication Competencies in either their first or second semester. Must be taken on the letter-grade basis. Credits: 4. Distribution Requirements: None.
+
+### Office Hours
+
+-   [Schedule an appointment](/contactandabout/)
+
+### classDocs/ Repository
+
+-   [classDocs/ at GitHub](https://github.com/AlleghenyCollege-SWS-105-04-F2024/classDocs)
+
+* * *
