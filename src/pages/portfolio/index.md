@@ -46,55 +46,46 @@ Otherwise, what else have I been up to? Have a look at my GitHub projects!
 
 * * *
 
-### Some main-event projects
+## Some main-event projects
 
-[
-
-![Faculty Talk](/portfolio/sample-project/facultytalk_dec2022.png "Faculty Talk")
 
 ## Faculty Talk
 
-Ethics, Computer Science, Society
+An beginning talk that covers much of my research now in *ethical computing*.
 
-2021
+<a href="https://www.youtube.com/watch?v=A8QsWP9NGUs" target="_blank" rel="noopener noreferrer">
+  <img src="/portfolio/sample-project/facultytalk_dec2022.png" alt="Faculty Talk, December 2022" />
+</a>
+
+
+## CuraLit
+
+Text mining, Visualizing intersecting ideas, 2026. A parsing program written in Rust to curate articles for the creation of research literature reviews and foundational knowledge. Create Custom AI Research Assistants (LLMs) from PubMed Literature corpora.
+
+<a href="https://github.com/developmentAC/curalit" target="_blank" rel="noopener noreferrer">
+  <img src="/images/curaLit_logo_800x800.png" alt="CuraLit" />
+</a>
 
 
 
-
-
-](/portfolio/sample-project/index_facultytalk/)
-
-[
-
-![GenExSt](/portfolio/sample-project/genexst_logo.png "GenExSt")
 
 ## GenExSt
 
-Gene Expression Analysis, Gene Correlation, Cancer
 
-2021
+Gene Expression Analysis, Gene Correlation, Cancer, 2021
 
-
-
-
-
-](/portfolio/sample-project/index_genexst/)
-
-[
-
-![BeagleTM](/portfolio/sample-project/beagleTM_logo2.png "BeagleTM")
+<a href="/portfolio/sample-project/genexst_logo.png" target="_blank" rel="noopener noreferrer">
+  <img src="/portfolio/sample-project/genexst_logo.png" alt="GenExSt" />
+</a>
 
 ## BeagleTM
 
-Text mining, Visualizing intersecting ideas
+Text mining, Visualizing intersecting ideas, 2023
 
-2023
+<a href="https://github.com/developmentAC/BeagleTA" target="_blank" rel="noopener noreferrer">
+  <img src="/portfolio/sample-project/beagleTM_logo2.png" alt="BeagleTM" />
+</a>
 
-
-
-
-
-](/portfolio/sample-project/index_beagletm/)
 
 [
 
