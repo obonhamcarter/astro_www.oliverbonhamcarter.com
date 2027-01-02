@@ -19,6 +19,13 @@ const path = Astro.url.pathname;
     <meta name="theme-color" content="#09243d" />
     <link rel="icon" href="/images/levelup.png" />
     <title>{title} | Oliver Bonham-Carter</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-61W97M1YME"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-61W97M1YME');
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

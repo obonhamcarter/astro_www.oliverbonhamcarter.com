@@ -139,7 +139,7 @@ This is JupyterLite, not a server-hosted Jupyter installation: code runs on the 
 
 R's webR kernel requires `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: require-corp`. Netlify sets both on `/live/*`; the local Astro preview sets them for all preview pages. Other hosts must set those headers too. Cross-origin isolation can block third-party notebook resources that do not grant CORS/CORP permission. The notebook requires a modern browser and an internet connection to load kernel resources.
 
-## Publish with GitHub and Netlify
+## Prepare the GitHub repository
 
 ### What to commit
 
@@ -178,6 +178,10 @@ The copied media is about 330 MB, so the first push and deploy may take time. Gi
 
    Authenticate when GitHub prompts you. For later changes, review `git status`, then use `git add .`, `git commit -m "Describe your changes"`, and `git push`.
 
+## Publish on Netlify
+
+Netlify deploys this site from the GitHub repository. The repository's `netlify.toml` configures the build command, output directory, Node and Python versions, and the cross-origin isolation headers required by the JupyterLite R kernel.
+
 ### Deploy and connect your domain
 
 1. In Netlify, select **Add new project → Import a Git repository → GitHub**, authorize access to the repository, and select it. For a repository containing only this Astro project, leave the base directory blank.
@@ -196,3 +200,8 @@ See Netlify's [repository deployment](https://docs.netlify.com/start/quickstarts
 - If `jupyter` is not found, activate `.venv` before running the build. If the R kernel cannot start, confirm the two headers, use a modern browser, and inspect browser network errors. The first load requires network access.
 - If a new or edited notebook does not appear, rebuild, refresh the browser, and check its local browser-stored copy. The build resets JupyterLite's task cache before generating the notebook site.
 - `astro.config.mjs` sets the canonical site URL and compatibility redirects. Change the URL and the sitemap URL in `public/robots.txt` if the final domain differs. The project assumes it is deployed at the **root** of a domain, not in a subdirectory.
+
+
+## Notes
+
+Add the Google Analytics tag for G-XXXXXXX to the shared site head in `src/layouts/Base.astro`. Astro check passes with no errors or warnings.
